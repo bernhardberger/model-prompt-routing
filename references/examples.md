@@ -14,7 +14,7 @@ remains subject to the user's choice, role defaults and applicable local policy.
 > remaining blocker. Stop once this behavior and its checks pass; ask if the fix
 > requires a public API change. Do not publish or deploy.
 
-A balanced model such as Sonnet 5.5 or GPT-6.1 Sol is a reasonable starting point.
+A balanced model such as Sonnet 5.6 or GPT-6.2 Sol is a reasonable starting point.
 For a narrow Haiku assignment, keep the reproduction and required check explicit.
 For Opus, avoid adding generic double-check or reviewer-child instructions. For
 GPT, define routine autonomy and the completion bar without prescribing every

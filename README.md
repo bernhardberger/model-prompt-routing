@@ -52,8 +52,9 @@ they can follow; use bounded subagents only where the current harness permits.
 ## Contents and policy
 
 - `SKILL.md`: concise task contract and selective reference routing.
-- `references/openai-gpt-6-official-guides.md`: current family, Sol 6.1 and Terra 6.1 guidance.
-- `references/claude-official-guides.md`: current Claude model-specific guidance.
+- `references/openai-gpt-6-official-guides.md`: current GPT-6.3 Astra, GPT-6.2 Sol, Terra 6.1 and Luna guidance, plus earlier GPT-6 versions.
+- `references/claude-official-guides.md`: current Opus 5.6, Sonnet 5.6, Haiku 5.5 and
+  Fable 5.2 guidance, plus superseded versions for migration.
 - `references/openai-gpt-5.6-official-guides.md`: full legacy-family guidance and
   API versus subscription accounting caveats.
 - `references/integration.md`: session/subagent ownership, provider boundaries
